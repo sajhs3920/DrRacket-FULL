@@ -20,16 +20,16 @@ The repository serves as a central reference for lecture materials, Racket progr
 | 06 | Arbitrary-Sized Data, Self Reference, Natural Recursion | [Open Lecture](https://github.com/sajhs3920/DrRacket-Arbitrary-sized-data-self-reference-and-natural-recursion) |
 | 07 | Simple Reference in Types and Natural Helpers | [Open Lecture](https://github.com/sajhs3920/DrRacket-Simple-reference-in-types-and-natural-helpers) |
 | 08 | Recursive Functions on Naturals; Three More Helper Rules | [Open Lecture](https://github.com/sajhs3920/DrRacket-Recursive-functions-on-naturals-three-more-helper-rules) |
-| 09 | Fixed Arity Trees | [Open Lecture]() |
-| 10 | Mutual Reference and Mutual Recursion | [Open Lecture]() |
-| 11 | 2 One-Of | [Open Lecture]() |
-| 12 | Local Expressions | [Open Lecture]() |
-| 13 | Abstraction and Polymorphic Functions | [Open Lecture]() |
-| 14 | Fold Functions | [Open Lecture]() |
-| 15 | Generative Recursion and Introduction to Lambda | [Open Lecture]() |
-| 16 | Search Problems | [Open Lecture]() |
-| 17 | Accumulators | [Open Lecture]() |
-| 19 | Sample Paper | [Open Lecture]() |
+| 09 | Fixed Arity Trees | [Open Lecture](https://github.com/sajhs3920/DrRacket-Fixed-arity-trees) |
+| 10 | Mutual Reference and Mutual Recursion | [Open Lecture](https://github.com/sajhs3920/DrRacket-Mutual-reference-and-mutual-recursion) |
+| 11 | 2 One-Of | [Open Lecture](https://github.com/sajhs3920/DrRacket-2-one-of) |
+| 12 | Local Expressions | [Open Lecture](https://github.com/sajhs3920/DrRacket-Local-Expressions) |
+| 13 | Abstraction and Polymorphic Functions | [Open Lecture](https://github.com/sajhs3920/DrRacket-Abstraction-and-Polymorphic-and-Fold-Functions) |
+| 14 | Fold Functions | [Open Lecture](https://github.com/sajhs3920/DrRacket-Abstraction-and-Polymorphic-and-Fold-Functions) |
+| 15 | Generative Recursion and Introduction to Lambda | [Open Lecture](https://github.com/sajhs3920/DrRacket-Generative-Recursion) |
+| 16 | Search Problems | [Open Lecture](https://github.com/sajhs3920/DrRacket-Search) |
+| 17 | Accumulators | [Open Lecture](https://github.com/sajhs3920/DrRacket-Accumulators-Tail-recursion-and-Graphs) |
+| 19 | Sample Paper | [Open Lecture](https://github.com/sajhs3920/Dr-Racket-Exam-Problems) |
 
 
 ---
