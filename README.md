@@ -29,6 +29,7 @@ The repository serves as a central reference for lecture materials, Racket progr
 | 15 | Generative Recursion and Introduction to Lambda | [Open Lecture](https://github.com/sajhs3920/DrRacket-Generative-Recursion) |
 | 16 | Search Problems | [Open Lecture](https://github.com/sajhs3920/DrRacket-Search) |
 | 17 | Accumulators | [Open Lecture](https://github.com/sajhs3920/DrRacket-Accumulators-Tail-recursion-and-Graphs) |
+| 19.01 | Mutation | [Open Lecture](https://github.com/sajhs3920/DrRacket-Mutation) |
 | 19 | Sample Paper | [Open Lecture](https://github.com/sajhs3920/Dr-Racket-Exam-Problems) |
 
 
