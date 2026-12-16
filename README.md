@@ -13,7 +13,7 @@ The repository serves as a central reference for lecture materials, Racket progr
 |:---:|---|:---:|
 | 00 | SPD CHECKLIST | [Open Lecture](https://github.com/sajhs3920/DrRacket-SPD-Checklist) |
 | 01 | Course Overview, BSL Expressions, Functions | [Open Lecture](https://github.com/sajhs3920/DrRacket-FULL/blob/main/CHAPTER%201.pdf) |
-| 02 , 03 | How to Design Functions (HtDF Recipe) , How to Design Data (HtDD Recipe) | [Open Lecture]([https://github.com/sajhs3920/DrRacket-How-to-Design-Funcation-and-Data-HtDf-HtDd](https://github.com/sajhs3920/DrRacket-FULL/blob/main/CHAPTER%202%20%2C%203.pdf)) |
+| 02 , 03 | How to Design Functions (HtDF Recipe) , How to Design Data (HtDD Recipe) | [Open Lecture](https://github.com/sajhs3920/DrRacket-FULL/blob/main/CHAPTER%202%20%2C%203.pdf) |
 | 04 | Interactive Programs, big-bang and HtDW Recipe | [Open Lecture](https://github.com/sajhs3920/DrRacket-FULL/blob/main/CHAPTER%204.pdf) |
 | 05 | Compound Data, Extending an Existing World Program | [Open Lecture](https://github.com/sajhs3920/DrRacket-FULL/blob/main/CHAPTER%205.pdf) |
 | 06 | Arbitrary-Sized Data, Self Reference, Natural Recursion | [Open Lecture](https://github.com/sajhs3920/DrRacket-Arbitrary-sized-data-self-reference-and-natural-recursion) |
